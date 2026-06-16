@@ -1,0 +1,2 @@
+1. git init: inicializar un repositorio
+2.- git add .
