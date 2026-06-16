@@ -1,2 +1,12 @@
 1. git init: inicializar un repositorio
-2.- git add .
+
+PARA REVISAR CAMBIOS / REGISTROS
+git status : ver estado del staging area
+git log
+git log --oneline : registro de versiones del proyecto
+
+
+ESTOS PASOS SE REPITEN A LO LARGO DEL PROYECTO
+2. git add .
+3. git commit -m "Iniciando proyecto ABP"
+4. git push  : envi de lo local a lo remoto
